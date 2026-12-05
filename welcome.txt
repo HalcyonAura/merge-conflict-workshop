@@ -1,0 +1,9 @@
+Welcome to the merge conflict practice repo!
+
+This first paragraph is the top of the file.
+
+Nothing in the middle of this file should ever change.
+It exists so you can see Git merge edits automatically
+when two people change different parts of the same file.
+
+This last paragraph is the bottom of the file.

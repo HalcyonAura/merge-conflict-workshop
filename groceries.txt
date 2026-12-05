@@ -1,0 +1,17 @@
+Weekly Groceries
+================
+
+Produce
+- apples
+- spinach
+- carrots
+
+Dairy
+- eggs
+- butter
+
+Pantry
+- rice
+- pasta
+- olive oil
+- granola
