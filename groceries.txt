@@ -2,7 +2,7 @@ Weekly Groceries
 ================
 
 Produce
-- apples
+- gala apples
 - spinach
 - carrots
 
@@ -20,3 +20,10 @@ Pantry
 Baking
 - flour
 - vanilla extract
+
+Protein
+- tofu
+- chicken thighs
+- edamame
+- almonds
+- salmon
